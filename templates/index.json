@@ -38,11 +38,11 @@
       ],
       "settings": {
         "image": "shopify://shop_images/TC_WebsiteImage_Jan26.png",
-        "deco_text": "BLACK FRIDAY",
-        "rest_text": "ALL MONTH",
-        "text": "FREE Shipping + New Deals every week",
+        "deco_text": "PROTEIN PACKED",
+        "rest_text": "SUPER SNACKS",
+        "text": "Knockout Flavours",
         "btn_label": "SHOP NOW",
-        "btn_url": "shopify://pages/black-friday"
+        "btn_url": "shopify://collections/all-products"
       }
     },
     "partner_Re77b3": {
